@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>SafeHaven — Support for Domestic Violence Survivors</title>
+  <style>
+    :root{--accent:#e75480;--bg:#f7f8fb;--card:#ffffff;--muted:#6b7280}
+    body{font-family:Inter,system-ui,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:#111;margin:0}
+    header{background:linear-gradient(90deg,#fff 0,#f1f6ff);padding:24px 16px;border-bottom:1px solid #e6e9ef}
+    .container{max-width:960px;margin:0 auto;padding:16px}
+    .hero{display:grid;grid-template-columns:1fr;gap:16px;align-items:center}
+    h1{margin:0;font-size:28px}
+    p.lead{margin:8px 0 0;color:var(--muted)}
+    .hotline{background:var(--accent);color:white;padding:14px;border-radius:10px;display:flex;justify-content:space-between;align-items:center;margin-top:12px}
+    .hotline strong{font-size:18px}
+    section.card{background:var(--card);border-radius:12px;padding:18px;margin-top:18px;box-shadow:0 6px 18px rgba(15,23,42,0.06)}
+    .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    ul{margin:0;padding-left:20px}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;text-decoration:none;background:var(--accent);color:#fff}
+    form input,form textarea,form select{width:100%;padding:10px;border-radius:8px;border:1px solid #e6e9ef;margin-top:8px}
+    footer{padding:24px 16px;color:var(--muted);font-size:14px;text-align:center}
+    @media(max-width:720px){.grid-2{grid-template-columns:1fr}.hero{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="hero">
+        <div>
+          <h1>SafeHaven — Support for people affected by domestic violence</h1>
+          <p class="lead">Practical help, safety planning and confidential resources. You are not alone.</p>
+          <div class="hotline" role="region" aria-label="Emergency hotline">
+            <div>
+              <div style="font-size:12px;opacity:0.9">In immediate danger?</div>
+              <strong>Call your local emergency number now</strong>
+            </div>
+            <div style="text-align:right">
+              <div style="font-size:12px;opacity:0.9">Hotline (example)</div>
+              <div style="font-weight:700">+1 (800) 123-4567</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card" aria-labelledby="what-is-dv">
+      <h2 id="what-is-dv">What is domestic violence?</h2>
+      <p>Domestic violence can be physical, emotional, sexual, financial, or psychological abuse by a partner, family member, or household member. Abuse is never the victim's fault.</p>
+      <div class="grid-2" style="margin-top:12px">
+        <div>
+          <h3>Signs of abuse</h3>
+          <ul>
+            <li>Physical harm or threats</li>
+            <li>Controlling behaviour and isolation</li>
+            <li>Threats to children or pets</li>
+            <li>Financial control or coercion</li>
+            <li>Persistent humiliation or manipulation</li>
+          </ul>
+        </div>
+        <div>
+          <h3>If you're worried</h3>
+          <p>Trust your instincts. Keep evidence (messages, photos), tell someone you trust, and make a safety plan. If you're in immediate danger, call emergency services.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="safety-plan">
+      <h2 id="safety-plan">Simple safety plan</h2>
+      <ol>
+        <li>Memorize important numbers and keep them somewhere safe.</li>
+        <li>Pack an emergency bag with ID, money, keys, medicines, and a phone charger.</li>
+        <li>Plan where to go (friend, shelter, police station).</li>
+        <li>Set a code word with trusted friends/family if you need help quickly.</li>
+        <li>If possible, save copies of important documents in a secure online account.</li>
+      </ol>
+    </section>
+
+    <section class="card" aria-labelledby="get-help">
+      <h2 id="get-help">Get help & resources</h2>
+      <div class="grid-2">
+        <div>
+          <h3>Local support</h3>
+          <p>Find shelters, legal aid, and counselling near you. Replace the hotline above with your country's services.</p>
+          <ul>
+            <li>Emergency shelter and housing</li>
+            <li>24/7 helplines (confidential)</li>
+            <li>Counselling and trauma support</li>
+            <li>Legal advice and protection orders</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Online & self-help</h3>
+          <p>Information about safety planning, evidence preservation, and mental health resources. Use secure browsers or private mode if someone monitors your device.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="contact">
+      <h2 id="contact">Find local help (confidential)</h2>
+      <p>Enter your city or region and we'll suggest nearby services. Do not use this form if someone else can see your screen.</p>
+      <form onsubmit="event.preventDefault();alert('This is a demo form. Replace with a secure backend.');">
+        <label for="country">Country / Region</label>
+        <select id="country" name="country">
+          <option>— Select —</option>
+          <option>Kazakhstan</option>
+          <option>United States</option>
+          <option>United Kingdom</option>
+          <option>Other</option>
+        </select>
+        <label for="city">City</label>
+        <input id="city" name="city" placeholder="City or town">
+        <label for="notes">Notes (optional)</label>
+        <textarea id="notes" name="notes" rows="3" placeholder="If safe, add details to help us find resources"></textarea>
+        <div style="margin-top:10px"><button class="btn" type="submit">Find Help</button></div>
+      </form>
+    </section>
+
+    <section class="card" aria-labelledby="support">
+      <h2 id="support">How you can help</h2>
+      <p>Support survivors by listening without judgement, offering practical help (transport, a safe place), and sharing verified resources. If you are a professional or volunteer, consider partnering with local services.</p>
+      <div style="margin-top:10px">
+        <a class="btn" href="#">Volunteer</a>
+        <a class="btn" style="background:#333;margin-left:8px" href="#">Donate</a>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="faq">
+      <h2 id="faq">Frequently asked questions</h2>
+      <h4>Is leaving always the safest option?</h4>
+      <p>Not always. Safety planning and professional advice can help determine the safest steps. Leaving without a plan can increase risk—talk to a trusted service first.</p>
+      <h4>Will help be confidential?</h4>
+      <p>Most helplines and shelters keep information confidential. Ask directly about privacy policies when you contact them.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p><strong>Disclaimer:</strong> This site is informational and not a substitute for professional advice. If you are in immediate danger, call your local emergency number.</p>
+      <p>&copy; <span id="year"></span> SafeHaven — Replace this demo content with local resources and hotlines.</p>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
